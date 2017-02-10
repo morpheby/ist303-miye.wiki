@@ -1,5 +1,5 @@
 ###Customer
-* enter guest number, first name, last name
+* enter one or all of following:  guest number, first name, last name
 * display reserved dates (allow cancellation, date adjustment)
 * display spa appointments (ability to change time, cancel)  
 * check-in
