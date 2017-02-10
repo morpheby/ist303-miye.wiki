@@ -18,5 +18,6 @@
 * make appointment
 
 ###Hotel reservation  
-* check available dates
+* select date, select number of occupants -> display if available
+* show calendar availability
 * make reservation
