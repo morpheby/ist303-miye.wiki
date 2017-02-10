@@ -3,6 +3,7 @@
 * display reserved dates (allow cancellation, date adjustment)
 * display spa appointments (ability to change time, cancel)  
 * check-in
+  * show available service appointments on day of check-in
 * check-out (print bill, print survey)
 * profile (credit card, address, etc.)
 
