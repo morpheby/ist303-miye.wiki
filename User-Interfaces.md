@@ -1,5 +1,5 @@
 ###Customer
-* searchable fields:  guest number, first name, last name
+* enter guest number, first name, last name
 * display reserved dates (allow cancellation, date adjustment)
 * display spa appointments (ability to change time, cancel)  
 * check-in
@@ -13,7 +13,9 @@
 * list all editable variables (room rates, # of rooms at each capacity, spa services offered, spa service rates, spa appointment hours allowed, peak season surcharge, weekend surcharge, cancellation policies, etc.)  
 
 ###Spa reservation 
- 
+* select a date, select a service -> show available times
+* select a date, select a time -> show available services
+* make appointment
 
 ###Hotel reservation  
 * check available dates
