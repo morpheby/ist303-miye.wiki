@@ -7,7 +7,7 @@
 * profile (credit card, address, etc.)
 
 ###Directions
-* list directions from each of the 4 directions  
+* list directions from N,S,E,W
 
 ###Management
 * list all editable variables (room rates, # of rooms at each capacity, spa services offered, spa service rates, spa appointment hours allowed, peak season surcharge, weekend surcharge, cancellation policies, etc.)  
