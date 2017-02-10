@@ -1,0 +1,20 @@
+###Customer
+* searchable fields:  guest number, first name, last name
+* display reserved dates (allow cancellation, date adjustment)
+* display spa appointments (ability to change time, cancel)  
+* check-in
+* check-out (print bill, print survey)
+* profile (credit card, address, etc.)
+
+###Directions
+* list directions from each of the 4 directions  
+
+###Management
+* list all editable variables (room rates, # of rooms at each capacity, spa services offered, spa service rates, spa appointment hours allowed, peak season surcharge, weekend surcharge, cancellation policies, etc.)  
+
+###Spa reservation 
+ 
+
+###Hotel reservation  
+* check available dates
+* make reservation
