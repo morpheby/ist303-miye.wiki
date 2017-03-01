@@ -18,6 +18,6 @@ itemized bill by individual at hotel.
 
 check in: room number, all guests w/IDs
 
-add check-out to 10 group
+add check-out to 10 group (first milestone)
 
 
